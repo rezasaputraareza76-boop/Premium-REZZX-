@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#10101b">
+<title>PixelMart — Toko Digital</title>
+<style>
+:root{--bg:#0b0b12;--panel:#141420;--panel2:#1b1b2a;--text:#f5f5ff;--muted:#a2a2b8;--purple:#9b7bff;--pink:#ff70bd;--line:#29293b;--green:#65e6b0}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 80% -10%,#322057 0,transparent 38%),var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}button,input,select{font:inherit}button{cursor:pointer}.wrap{width:min(1160px,92%);margin:auto}
+header{position:sticky;top:0;z-index:10;background:#0b0b12dc;backdrop-filter:blur(18px);border-bottom:1px solid #ffffff10}.nav{height:74px;display:flex;align-items:center;justify-content:space-between;gap:16px}.brand{font-size:1.25rem;font-weight:900;letter-spacing:-.7px;display:flex;align-items:center;gap:10px}.logo{display:grid;place-items:center;width:38px;height:38px;border-radius:13px;background:linear-gradient(135deg,var(--purple),var(--pink));color:white;box-shadow:0 8px 28px #9b7bff40}.brand span em{font-style:normal;color:var(--purple)}.nav-actions{display:flex;gap:10px;align-items:center}.pillbtn,.primary,.secondary{border:0;border-radius:13px;padding:11px 15px;color:white;font-weight:750}.pillbtn{background:var(--panel2);border:1px solid var(--line)}.primary{background:linear-gradient(120deg,#8a68ff,#c05dff);box-shadow:0 8px 24px #8a68ff30}.secondary{background:#242438;border:1px solid #37374c}.hero{padding:64px 0 38px;display:grid;grid-template-columns:1.2fr .8fr;gap:30px;align-items:center}.eyebrow{display:inline-flex;gap:8px;align-items:center;padding:8px 12px;border:1px solid #8d72ff55;border-radius:99px;background:#9b7bff13;color:#c8baff;font-size:.82rem;font-weight:700}.dot{width:7px;height:7px;border-radius:50%;background:var(--green);box-shadow:0 0 12px var(--green)}h1{font-size:clamp(2.4rem,5.4vw,4.5rem);line-height:1.02;letter-spacing:-2.8px;margin:20px 0}.gradient{background:linear-gradient(100deg,#b7a4ff,#ff8bce);color:transparent;background-clip:text}.hero p{color:var(--muted);line-height:1.8;max-width:560px}.hero-visual{min-height:275px;border:1px solid #ffffff18;border-radius:28px;background:linear-gradient(145deg,#211a3c,#161624 65%);padding:24px;position:relative;overflow:hidden}.orb{position:absolute;width:200px;height:200px;border-radius:50%;background:linear-gradient(135deg,#8e6bff,#ff78c6);filter:blur(2px);opacity:.85;right:-35px;top:-40px}.visual-card{position:relative;z-index:1;background:#12121dcc;border:1px solid #ffffff24;border-radius:20px;padding:20px;margin-top:55px;backdrop-filter:blur(10px)}.visual-card strong{font-size:1.2rem}.visual-card p{margin:7px 0 0;font-size:.9rem}.stats{display:flex;gap:24px;margin-top:25px}.stats b{display:block;font-size:1.1rem}.stats small{color:var(--muted)}.section-head{display:flex;justify-content:space-between;gap:18px;align-items:end;margin:30px 0 20px}.section-head h2{margin:0;font-size:1.65rem;letter-spacing:-.7px}.section-head p{color:var(--muted);margin:7px 0 0}.searchbar{display:flex;gap:10px;margin:20px 0 16px}.searchbox{position:relative;flex:1}.searchbox span{position:absolute;left:15px;top:50%;transform:translateY(-50%);color:var(--muted)}.searchbox input{width:100%;padding:15px 15px 15px 43px;border-radius:15px;background:var(--panel);border:1px solid var(--line);color:white;outline:none}.searchbox input:focus{border-color:var(--purple)}select{background:var(--panel);border:1px solid var(--line);color:white;border-radius:15px;padding:0 14px;max-width:46%}.chips{display:flex;gap:9px;overflow:auto;padding:2px 0 12px}.chip{white-space:nowrap;border:1px solid var(--line);background:var(--panel);color:var(--muted);padding:9px 14px;border-radius:99px}.chip.active{background:#8d6aff24;border-color:#9b7bff;color:#d9ceff}.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-bottom:45px}.product{background:linear-gradient(155deg,#191927,#12121c);border:1px solid var(--line);border-radius:20px;padding:16px;transition:.2s;min-width:0}.product:hover{transform:translateY(-4px);border-color:#6550a4;box-shadow:0 15px 35px #0003}.product-top{display:flex;justify-content:space-between;align-items:start;gap:8px}.appicon{width:54px;height:54px;border-radius:17px;display:grid;place-items:center;font-size:1.45rem;font-weight:900;color:white;box-shadow:inset 0 1px #ffffff35}.tag{font-size:.68rem;padding:6px 8px;border-radius:8px;background:#65e6b018;color:var(--green);font-weight:800}.product h3{font-size:1rem;margin:17px 0 5px}.plan{font-size:.82rem;color:var(--muted);min-height:35px;line-height:1.5}.price-row{display:flex;justify-content:space-between;align-items:end;gap:8px;margin-top:15px}.price{font-weight:900;font-size:1.12rem;letter-spacing:-.4px}.period{display:block;font-size:.73rem;font-weight:500;color:var(--muted);margin-top:3px}.add{border:1px solid #9b7bff66;background:#9b7bff1b;color:#d8ceff;border-radius:11px;padding:9px 12px;font-weight:800}.add:hover{background:#9b7bff;color:#fff}.empty{grid-column:1/-1;text-align:center;padding:55px 20px;color:var(--muted);background:var(--panel);border:1px dashed var(--line);border-radius:20px}.trust{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:8px 0 55px}.trust div{border:1px solid var(--line);border-radius:17px;background:#13131e;padding:18px}.trust strong{display:block;margin:7px 0}.trust p{margin:0;color:var(--muted);font-size:.85rem;line-height:1.6}.cart-float{position:fixed;right:22px;bottom:22px;z-index:12;border:0;border-radius:17px;background:linear-gradient(120deg,#8a68ff,#c05dff);color:#fff;padding:15px 18px;font-weight:850;box-shadow:0 12px 35px #0007}.count{display:inline-grid;place-items:center;min-width:22px;height:22px;border-radius:99px;background:white;color:#5c35c5;margin-left:7px;padding:0 5px}.modal-backdrop{position:fixed;inset:0;background:#000a;z-index:20;display:none;align-items:center;justify-content:center;padding:15px}.modal-backdrop.show{display:flex}.modal{width:min(600px,100%);max-height:90vh;overflow:auto;background:#151521;border:1px solid #37374b;border-radius:24px;padding:24px;box-shadow:0 30px 90px #0009}.modal-head{display:flex;justify-content:space-between;align-items:center;gap:12px}.modal h2{margin:0}.close{border:0;background:#28283a;color:white;border-radius:10px;width:38px;height:38px;font-size:1.2rem}.cart-list{margin:20px 0}.cart-item{display:flex;align-items:center;justify-content:space-between;gap:12px;border-bottom:1px solid var(--line);padding:13px 0}.cart-item small{display:block;color:var(--muted);margin-top:4px}.qty{display:flex;align-items:center;gap:9px}.qty button{border:1px solid var(--line);background:#252539;color:white;border-radius:8px;width:28px;height:28px}.total{display:flex;justify-content:space-between;font-size:1.15rem;font-weight:900;padding:17px 0}.field{display:grid;gap:7px;margin:14px 0}.field label{font-size:.86rem;color:#c7c7d8;font-weight:700}.field input,.field select,.field textarea{width:100%;padding:13px;border-radius:12px;border:1px solid var(--line);background:#0f0f18;color:white;outline:none;max-width:none}.payment-note{background:#252039;border:1px solid #57447e;color:#d6caff;border-radius:13px;padding:13px;font-size:.85rem;line-height:1.6}.wide{width:100%;margin-top:12px;padding:14px}.fineprint{font-size:.78rem;color:var(--muted);line-height:1.7}footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:.84rem}.footer-inner{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+@media(max-width:900px){.grid{grid-template-columns:repeat(3,1fr)}.hero{grid-template-columns:1fr .75fr}.hero-visual{min-height:240px}.stats{gap:15px}}
+@media(max-width:650px){.nav{height:64px}.brand{font-size:1.05rem}.nav .pillbtn{display:none}.hero{padding:43px 0 25px;grid-template-columns:1fr}.hero h1{letter-spacing:-1.8px}.hero-visual{min-height:200px}.visual-card{margin-top:35px}.stats{gap:22px}.section-head{align-items:start;flex-direction:column}.searchbar{flex-direction:column}.searchbar select{max-width:none;padding:14px}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}.product{padding:12px;border-radius:16px}.appicon{width:46px;height:46px;border-radius:14px}.product h3{margin-top:13px}.price{font-size:1rem}.add{padding:8px 9px}.trust{grid-template-columns:1fr}.cart-float{right:14px;bottom:14px}.modal{padding:18px}}
+@media(max-width:360px){.grid{grid-template-columns:1fr}.price-row{align-items:center}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <div class="brand"><div class="logo">P</div><span>Pixel<em>Mart</em></span></div>
+  <div class="nav-actions"><button class="pillbtn" onclick="document.querySelector('#produk').scrollIntoView({behavior:'smooth'})">Jelajahi produk</button><button class="primary" onclick="openCart()">🛒 Keranjang <span id="navCount">0</span></button></div>
+</div></header>
+<main class="wrap">
+  <section class="hero">
+    <div>
+      <div class="eyebrow"><span class="dot"></span> TOKO PRODUK DIGITAL</div>
+      <h1>Upgrade kreativitasmu. <span class="gradient">Mulai sekarang.</span></h1>
+      <p>Temukan aplikasi favorit untuk edit video, desain, streaming, dan produktivitas. Pilih produk, masukkan ke keranjang, lalu lanjutkan pemesanan dengan mudah.</p>
+      <div class="stats"><div><b>12+ Produk</b><small>Pilihan digital</small></div><div><b>Praktis</b><small>Pesan online</small></div><div><b>24/7</b><small>Belanja kapan saja</small></div></div>
+    </div>
+    <div class="hero-visual"><div class="orb"></div><div class="visual-card"><div style="font-size:2rem">✦ ✧ ✦</div><strong>Semua kebutuhan digitalmu</strong><p>Satu tempat untuk aplikasi kreatif dan hiburan.</p><div style="margin-top:15px;color:#c7baff;font-weight:800">Pilih • Pesan • Konfirmasi</div></div></div>
+  </section>
+  <section id="produk">
+    <div class="section-head"><div><h2>Temukan produk</h2><p>Pilih aplikasi, paket langganan, atau nominal top up game sesuai kebutuhanmu.</p></div><span style="color:var(--muted);font-size:.85rem" id="resultCount">12 produk</span></div>
+    <div class="searchbar"><div class="searchbox"><span>⌕</span><input id="search" type="search" placeholder="Cari CapCut, Netflix, Canva..." aria-label="Cari produk"></div><select id="sort" aria-label="Urutkan produk"><option value="default">Urutan: rekomendasi</option><option value="low">Harga terendah</option><option value="high">Harga tertinggi</option><option value="az">Nama A–Z</option></select></div>
+    <div class="chips" id="chips"></div>
+    <div class="grid" id="grid"></div>
+  </section>
+  <section class="trust">
+    <div><span style="font-size:1.5rem">🔒</span><strong>Pemesanan jelas</strong><p>Detail produk dan jumlah pesanan ditampilkan sebelum kamu mengirim order.</p></div>
+    <div><span style="font-size:1.5rem">💬</span><strong>Konfirmasi mudah</strong><p>Pesanan dapat diteruskan ke WhatsApp admin setelah nomor toko diatur.</p></div>
+    <div><span style="font-size:1.5rem">✨</span><strong>Produk pilihan</strong><p>Pastikan paket, durasi, dan metode aktivasi dikonfirmasi sebelum membeli.</p></div>
+  </section>
+</main>
+<footer><div class="wrap footer-inner"><span>© <span id="year"></span> PixelMart. Toko digital.</span><span>Harga top up adalah contoh nominal. Pastikan harga, server, dan ID game sebelum membayar.</span></div></footer>
+<button class="cart-float" onclick="openCart()">🛒 Lihat keranjang <span class="count" id="floatCount">0</span></button>
+<div class="modal-backdrop" id="cartModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" onclick="if(event.target===this)closeCart()">
+  <div class="modal"><div class="modal-head"><h2 id="modalTitle">Keranjang & pembayaran</h2><button class="close" onclick="closeCart()" aria-label="Tutup">×</button></div>
+    <div id="cartContent"></div>
+    <div id="checkoutForm" style="display:none">
+      <div class="field"><label for="buyer">Nama pembeli</label><input id="buyer" placeholder="Nama kamu" autocomplete="name"></div>
+      <div class="field"><label for="contact">Nomor WhatsApp</label><input id="contact" placeholder="08xxxxxxxxxx" inputmode="tel"></div>
+      <div class="field"><label for="gameid">ID game / User ID (khusus top up game)</label><input id="gameid" placeholder="Isi jika memesan top up game (opsional)"></div>
+      <div class="field"><label for="serverid">Server / Zone ID (jika diperlukan)</label><input id="serverid" placeholder="Isi jika game memerlukannya (opsional)"></div>
+      <div class="field"><label for="payment">Metode pembayaran yang diinginkan</label><select id="payment"><option>Transfer bank</option><option>QRIS</option><option>DANA</option><option>GoPay</option><option>OVO</option></select></div>
+      <div class="payment-note"><b>Info pembayaran</b><br>Halaman ini belum terhubung ke payment gateway. Admin perlu mengirim instruksi pembayaran atau QRIS yang valid setelah menerima pesanan. Jangan masukkan PIN, OTP, atau kata sandi pembayaran di sini.</div>
+      <button class="primary wide" onclick="submitOrder()">Kirim detail pesanan</button>
+      <p class="fineprint">Tombol ini menyiapkan pesanan untuk dikirim ke WhatsApp admin. Atur nomor WhatsApp toko pada kode HTML sebelum dipakai. Pembayaran belum diproses otomatis.</p>
+    </div>
+  </div>
+</div>
+<script>
+const products=[
+ {id:1,name:"Alight Motion",plan:"Premium • 1 bulan",price:100,category:"Editing",icon:"A",color:"linear-gradient(135deg,#ff7b35,#e82e6c)",tag:"Hemat"},
+ {id:2,name:"Alight Motion",plan:"Premium • 1 tahun",price:1000,category:"Editing",icon:"A",color:"linear-gradient(135deg,#ff7b35,#e82e6c)",tag:"Tahunan"},
+ {id:3,name:"CapCut",plan:"Pro • 1 minggu",price:9000,category:"Editing",icon:"剪",color:"linear-gradient(135deg,#252532,#5a5a70)",tag:"Mingguan"},
+ {id:4,name:"CapCut",plan:"Pro • 1 bulan",price:10000,category:"Editing",icon:"剪",color:"linear-gradient(135deg,#252532,#5a5a70)",tag:"Populer"},
+ {id:5,name:"Netflix",plan:"Paket • 1 bulan",price:15000,category:"Hiburan",icon:"N",color:"linear-gradient(135deg,#ff3b45,#9b0012)",tag:"Bulanan"},
+ {id:6,name:"Netflix",plan:"Paket • 1 tahun",price:20000,category:"Hiburan",icon:"N",color:"linear-gradient(135deg,#ff3b45,#9b0012)",tag:"Tahunan"},
+ {id:7,name:"Canva",plan:"Paket desain",price:2000,category:"Desain",icon:"C",color:"linear-gradient(135deg,#36c7db,#765bff)",tag:"Hemat"},
+ {id:8,name:"Wink",plan:"Premium • 1 bulan",price:5000,category:"Editing",icon:"W",color:"linear-gradient(135deg,#f67ab5,#8c63ff)",tag:"Bulanan"},
+ {id:9,name:"Spotify",plan:"Premium • 1 bulan",price:9000,category:"Hiburan",icon:"≋",color:"linear-gradient(135deg,#29df89,#087d50)",tag:"Bulanan"},
+ {id:10,name:"Spotify",plan:"Premium • 1 tahun",price:15000,category:"Hiburan",icon:"≋",color:"linear-gradient(135deg,#29df89,#087d50)",tag:"Tahunan"},
+ {id:11,name:"YouTube Premium",plan:"Paket • 1 bulan",price:22000,category:"Hiburan",icon:"▶",color:"linear-gradient(135deg,#ff4b4b,#bd1010)",tag:"Populer"},
+ {id:12,name:"Picsart",plan:"Gold • 1 bulan",price:14000,category:"Desain",icon:"P",color:"linear-gradient(135deg,#f5a44a,#e44994)",tag:"Kreatif"},
+ {id:13,name:"Lightroom",plan:"Premium • 1 bulan",price:16000,category:"Desain",icon:"Lr",color:"linear-gradient(135deg,#2457b5,#122d68)",tag:"Foto"},
+ {id:14,name:"Viu",plan:"Premium • 1 bulan",price:12000,category:"Hiburan",icon:"V",color:"linear-gradient(135deg,#ffce40,#ff782d)",tag:"Streaming"},
+ {id:15,name:"ChatGPT Plus",plan:"Paket berlangganan",price:35000,category:"Produktivitas",icon:"✳",color:"linear-gradient(135deg,#3bd5ae,#137c77)",tag:"AI"},
+ {id:16,name:"Microsoft 365",plan:"Paket produktivitas",price:20000,category:"Produktivitas",icon:"▦",color:"linear-gradient(135deg,#ef7956,#d6406c)",tag:"Kerja"},
+ ...[
+  ["Free Fire","FF", "linear-gradient(135deg,#ff9636,#e7472c)"],
+  ["Mobile Legends","ML", "linear-gradient(135deg,#4b8dff,#7545d8)"],
+  ["PUBG Mobile","PUBG", "linear-gradient(135deg,#e8b84b,#8b5a20)"],
+  ["Genshin Impact","GI", "linear-gradient(135deg,#72d8bd,#3975ba)"],
+  ["Roblox","R$", "linear-gradient(135deg,#4b4b5a,#171720)"]
+ ].flatMap((g,i)=>[1000,2000,5000,10000,20000,50000,100000,200000,500000,1000000].map((nominal,j)=>({
+  id:100+i*10+j,name:g[0]+" Top Up",plan:"Nominal "+rupiah(nominal)+" • harga contoh",price:nominal,category:"Top Up Game",icon:g[1],color:g[2],tag:"Top Up"
+ })))
+]
+const categories=["Semua","Top Up Game","Editing","Desain","Hiburan","Produktivitas"];
+let activeCategory="Semua",cart={};
+const rupiah=n=>"Rp"+Number(n).toLocaleString("id-ID");
+const safe=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+function renderChips(){document.getElementById("chips").innerHTML=categories.map(c=>`<button class="chip ${activeCategory===c?'active':''}" onclick="setCategory('${c}')">${c}</button>`).join("")}
+function setCategory(c){activeCategory=c;renderChips();renderProducts()}
+function renderProducts(){
+ let q=document.getElementById("search").value.trim().toLowerCase(),sort=document.getElementById("sort").value;
+ let list=products.filter(p=>(activeCategory==="Semua"||p.category===activeCategory)&&(p.name+" "+p.plan+" "+p.category).toLowerCase().includes(q));
+ if(sort==="low")list.sort((a,b)=>a.price-b.price);if(sort==="high")list.sort((a,b)=>b.price-a.price);if(sort==="az")list.sort((a,b)=>a.name.localeCompare(b.name));
+ document.getElementById("resultCount").textContent=list.length+" produk";
+ document.getElementById("grid").innerHTML=list.length?list.map(p=>`<article class="product"><div class="product-top"><div class="appicon" style="background:${p.color}">${p.icon}</div><span class="tag">${p.tag}</span></div><h3>${p.name}</h3><div class="plan">${p.plan}</div><div class="price-row"><div class="price">${rupiah(p.price)}<span class="period">/ paket</span></div><button class="add" onclick="addToCart(${p.id})">+ Tambah</button></div></article>`).join(""):`<div class="empty">🔎<br><b>Produk tidak ditemukan</b><br>Coba kata kunci lain atau pilih kategori “Semua”.</div>`;
+}
+function cartCount(){return Object.values(cart).reduce((a,b)=>a+b,0)}
+function cartTotal(){return products.reduce((s,p)=>s+p.price*(cart[p.id]||0),0)}
+function updateCounts(){document.getElementById("navCount").textContent=cartCount();document.getElementById("floatCount").textContent=cartCount()}
+function addToCart(id){cart[id]=(cart[id]||0)+1;updateCounts();if(document.getElementById("cartModal").classList.contains("show"))renderCart();const b=document.querySelector(".cart-float");b.style.transform="scale(1.04)";setTimeout(()=>b.style.transform="",180)}
+function changeQty(id,d){cart[id]=(cart[id]||0)+d;if(cart[id]<=0)delete cart[id];updateCounts();renderCart()}
+function openCart(){document.getElementById("cartModal").classList.add("show");renderCart()}
+function closeCart(){document.getElementById("cartModal").classList.remove("show")}
+function renderCart(){
+ const items=products.filter(p=>cart[p.id]);const content=document.getElementById("cartContent"),form=document.getElementById("checkoutForm");
+ if(!items.length){content.innerHTML='<div class="empty" style="margin-top:20px">Keranjangmu masih kosong.<br>Tambahkan produk yang kamu inginkan dulu.</div>';form.style.display="none";return}
+ content.innerHTML='<div class="cart-list">'+items.map(p=>`<div class="cart-item"><div><b>${p.name}</b><small>${rupiah(p.price)} × ${cart[p.id]}</small></div><div class="qty"><button onclick="changeQty(${p.id},-1)">−</button><b>${cart[p.id]}</b><button onclick="changeQty(${p.id},1)">+</button></div></div>`).join("")+'</div><div class="total"><span>Total</span><span>'+rupiah(cartTotal())+'</span></div>';
+ form.style.display="block";
+}
+function submitOrder(){
+ const name=document.getElementById("buyer").value.trim(),contact=document.getElementById("contact").value.trim(),method=document.getElementById("payment").value;
+ if(!name||!contact){alert("Isi nama dan nomor WhatsApp terlebih dahulu.");return}
+ const items=products.filter(p=>cart[p.id]).map(p=>`- ${p.name} (${p.plan}) x${cart[p.id]} = ${rupiah(p.price*cart[p.id])}`).join("\n");
+ const message=`Halo admin PixelMart, saya ingin memesan:\n\n${items}\n\nTotal: ${rupiah(cartTotal())}\nNama: ${name}\nWhatsApp pembeli: ${contact}\nMetode pembayaran pilihan: ${method}\n\nID game / User ID: ${document.getElementById("gameid").value.trim()||"-"}\nServer / Zone ID: ${document.getElementById("serverid").value.trim()||"-"}\nMohon konfirmasi ketersediaan dan instruksi pembayaran.`;
+ // Ganti dengan nomor WhatsApp toko: kode negara + nomor, tanpa tanda + atau spasi.
+ const ADMIN_WHATSAPP="6281234567890";
+ if(ADMIN_WHATSAPP==="6281234567890"){alert("Sebelum digunakan, ganti nomor contoh 6281234567890 di kode HTML dengan nomor WhatsApp toko kamu. Pesanan belum dikirim.");return}
+ window.open("https://wa.me/"+ADMIN_WHATSAPP+"?text="+encodeURIComponent(message),"_blank","noopener");
+}
+document.getElementById("search").addEventListener("input",renderProducts);
+document.getElementById("sort").addEventListener("change",renderProducts);
+document.getElementById("year").textContent=new Date().getFullYear();
+renderChips();renderProducts();updateCounts();
+document.addEventListener("keydown",e=>{if(e.key==="Escape")closeCart()});
+</script>
+</body>
+</html>
